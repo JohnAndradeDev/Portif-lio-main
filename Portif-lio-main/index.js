@@ -73,7 +73,7 @@ function Header() {
             <i data-lucide="linkedin"></i>
           </a>
           <a
-            href="Curriculo_John_2026.pdf"
+            href="Curriculo_Johnatan_2026.pdf"
             className="contactLink"
             target="_blank"
             rel="noopener noreferrer"
